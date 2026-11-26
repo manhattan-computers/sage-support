@@ -1,0 +1,21 @@
+# Private support evidence and exports must never enter this public repository.
+private/
+cases/
+case-data/
+source/
+upload/
+*.bak
+*.backup
+*.mdf
+*.ldf
+*.dct
+*.zip
+*.xlsx
+*.docx
+*.pdf
+*.log
+.env
+.env.*
+node_modules/
+playwright-report/
+test-results/
